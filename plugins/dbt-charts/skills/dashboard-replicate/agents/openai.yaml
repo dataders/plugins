@@ -1,0 +1,21 @@
+interface:
+  display_name: Dashboard Replicate
+  short_description: Rebuild an existing dashboard in dbt Charts
+  default_prompt: Use $dbt-charts:dashboard-replicate to reproduce this dashboard.
+dependencies:
+  tools:
+    - type: mcp
+      value: dbt-charts
+      description: dbt Charts MCP server powered by the Dataface CLI
+      transport: stdio
+      command: uvx
+      args:
+        - --from
+        - dataface[mcp]==0.4.0
+        - --with
+        - mcp==1.25.0
+        - dft
+        - mcp
+        - serve
+      env:
+        DFT_NO_AUTO_INSTALL: "1"
