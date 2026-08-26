@@ -1,7 +1,7 @@
 {
-  "name": "openai-curated",
+  "name": "dbt-charts-local",
   "interface": {
-    "displayName": "Codex official"
+    "displayName": "dbt Charts local test"
   },
   "plugins": [
     {
