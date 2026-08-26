@@ -1,0 +1,24 @@
+{
+  "name": "dbt-charts",
+  "version": "0.1.0",
+  "description": "Build, explore, and review dbt-native dashboards with the Dataface CLI and MCP server.",
+  "author": {
+    "name": "dbt Labs",
+    "url": "https://www.getdbt.com"
+  },
+  "homepage": "https://docs.dataface.com",
+  "repository": "https://github.com/dbt-labs/dbt-charts",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "dbt Charts",
+    "shortDescription": "Build and analyze dbt-native dashboards.",
+    "longDescription": "Workflow skills for building, exploring, troubleshooting, and reviewing dbt Charts dashboards. The Dataface MCP server starts lazily when a workflow skill is selected.",
+    "developerName": "dbt Labs",
+    "category": "Data & Analytics",
+    "capabilities": [
+      "Skills",
+      "MCP"
+    ],
+    "defaultPrompt": "Use $dbt-charts:dashboard-build to explore my dbt project and build a dashboard."
+  }
+}

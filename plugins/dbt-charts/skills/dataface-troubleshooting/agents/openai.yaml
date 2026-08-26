@@ -1,0 +1,21 @@
+interface:
+  display_name: Dataface Troubleshooting
+  short_description: Diagnose dashboard and query failures
+  default_prompt: Use $dbt-charts:dataface-troubleshooting to fix this dbt Charts error.
+dependencies:
+  tools:
+    - type: mcp
+      value: dbt-charts
+      description: dbt Charts MCP server powered by the Dataface CLI
+      transport: stdio
+      command: uvx
+      args:
+        - --from
+        - dataface[mcp]==0.4.0
+        - --with
+        - mcp==1.25.0
+        - dft
+        - mcp
+        - serve
+      env:
+        DFT_NO_AUTO_INSTALL: "1"

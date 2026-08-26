@@ -1,0 +1,21 @@
+interface:
+  display_name: Dashboard Structural Review
+  short_description: Review dashboard YAML without rendering
+  default_prompt: Use $dbt-charts:dashboard-structural-review to check this dashboard.
+dependencies:
+  tools:
+    - type: mcp
+      value: dbt-charts
+      description: dbt Charts MCP server powered by the Dataface CLI
+      transport: stdio
+      command: uvx
+      args:
+        - --from
+        - dataface[mcp]==0.4.0
+        - --with
+        - mcp==1.25.0
+        - dft
+        - mcp
+        - serve
+      env:
+        DFT_NO_AUTO_INSTALL: "1"

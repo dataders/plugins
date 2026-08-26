@@ -1,0 +1,21 @@
+interface:
+  display_name: Dataface MCP Setup
+  short_description: Configure or diagnose the dashboard MCP
+  default_prompt: Use $dbt-charts:dataface-mcp-setup to diagnose this dbt Charts MCP connection.
+dependencies:
+  tools:
+    - type: mcp
+      value: dbt-charts
+      description: dbt Charts MCP server powered by the Dataface CLI
+      transport: stdio
+      command: uvx
+      args:
+        - --from
+        - dataface[mcp]==0.4.0
+        - --with
+        - mcp==1.25.0
+        - dft
+        - mcp
+        - serve
+      env:
+        DFT_NO_AUTO_INSTALL: "1"

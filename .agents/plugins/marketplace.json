@@ -2220,6 +2220,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "dbt-charts",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dbt-charts"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
     }
   ]
 }
